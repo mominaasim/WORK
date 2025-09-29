@@ -1,0 +1,405 @@
+/* ===== Base Colors ===== */
+/* :root {
+  --primary-bg: #0d1b2a;   
+  --secondary-bg: #0d1b2a; 
+  --accent: #f0b505;       
+  --light-text: #c3c1c1;  
+  --muted-text: #170202;   
+}
+:root {
+  --primary-color: #111111; 
+  --accent-color: #d4af37; 
+  --text-color: #f8f9fa;
+  --bg-color: #ffffff;
+} */
+
+:root {
+  --primary-bg: #000000;   
+  --secondary-bg: #002a56; 
+  --accent: #f0b505;       
+  --light-text: rgb(26, 26, 26);  
+  --muted-text: #ffffff;   
+}
+
+/* ===== Global ===== */
+body {
+  background-color: var(--primary-bg);
+  color: var(--light-text);
+  font-family: "Poppins", sans-serif;
+  font-weight: 200;
+}
+h1, h2, h3, h4, h5 {
+  color: var(--accent);
+  font-weight: 200;
+}
+p {
+  color: var(--muted-text);
+  line-height: 1.7;
+  font-weight: 200;
+}
+
+/* ===== Hero Section Carousel ===== */
+.hero-section {
+  height: 100vh;
+  position: relative;
+}
+.hero-section .carousel-item img {
+  height: 100vh;
+  object-fit: cover;
+  filter: brightness(60%);
+}
+.hero-section .carousel-caption {
+  bottom: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  background: rgba(13, 27, 42, 0.5);
+  padding: 20px;
+}
+.hero-section h1,
+.hero-section p {
+  color: #fff;
+  font-weight: 200;
+}
+.hero-section .btn {
+  border-radius: 30px;
+  padding: 12px 30px;
+  background-color: var(--accent);
+  border: none;
+  color: #fff;
+  font-weight: 200;
+}
+.hero-section .btn:hover {
+  background-color: #e05a5a;
+}
+
+/* ===== Navbar ===== */
+.navbar, footer {
+  background-color: var(--primary-bg);
+}
+.navbar .nav-link {
+  color: var(--light-text) !important;
+  font-weight: 200;
+}
+.navbar .nav-link:hover,
+.navbar .nav-link.active {
+  color: var(--accent) !important;
+}
+
+/* ===== About Section ===== */
+#about {
+  background-color: var(--secondary-bg);
+  padding: 60px 0;
+
+}
+
+#about h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+#about p {
+  font-size: 1.1rem;
+  font-weight: 200;
+  color: aliceblue;
+}
+
+/* Services Section */
+#portraits {
+    background-color: var(--primary-bg);
+}
+
+
+
+
+.container.text-center p {
+  color: var(--light-text);   /* readable on dark backgrounds */
+  font-size: 1.1rem;
+  line-height: 1.6;
+  margin-top: 10px;
+}
+
+
+
+
+
+#portraits h2 {
+    font-size: 2.5rem;
+    margin-bottom: 30px;
+}
+
+#portraits .card {
+    border-radius: 8px;
+    #portraits .card {
+    width: 300px;       /* pick your size */
+    height: 300px;      /* same as width */
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    text-align: center;
+}
+#portraits .card-img-top {
+    flex: 1;
+    object-fit: cover;
+}
+
+}
+
+
+#portraits .card-body {
+    text-align: center;
+}
+
+#portraits .card-title {
+    font-size: 1.25rem;
+}
+
+#portraits .card-img-top {
+    width: 100%;          /* makes it fill the card width */
+    aspect-ratio: 1/1;    /* keeps it a perfect square */
+    object-fit: cover;    /* ensures image crops properly */
+    border-radius: 8px;   /* keeps rounded corners consistent */
+}
+
+#potraits p{
+  color: #000;
+}
+
+/* For light background sections */
+    section.bg-light p {
+      color: var(--muted-text);   /* dark text */
+    }
+
+/* ===== Pricing Section ===== */
+#pricing {
+  background-color: var(--secondary-bg);
+}
+#pricing h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+#pricing .card {
+  background-color: var(--primary-bg);
+  border: 1px solid var(--accent);
+  color: var(--light-text);
+  border-radius: 12px;
+  transition: all 0.4s ease;
+}
+#pricing .card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* ===== Social Media Section ===== */
+#social {
+  background-color: var(--primary-bg);
+}
+#social h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+}
+#social .btn-outline-dark {
+  border-radius: 30px;
+  font-size: 1.1rem;
+  color: var(--accent);
+  border-color: var(--accent);
+  font-weight: 200;
+}
+#social .btn-outline-dark:hover {
+  background-color: var(--accent);
+  color: #fff;
+}
+
+/* ===== Contact Form ===== */
+#contact-form {
+  background-color: var(--secondary-bg);
+}
+#contact-form h2 {
+  font-size: 2.5rem;
+  margin-bottom: 30px;
+  color: var(--accent);
+}
+#contact-form .form-control, 
+#contact-form .form-select {
+  border-radius: 8px;
+  background-color: #2a2f3a;
+  color: var(--light-text);
+  border: 1px solid #444;
+  font-weight: 200;
+}
+#contact-form .form-control:focus,
+#contact-form .form-select:focus {
+  border-color: var(--accent);
+  box-shadow: none;
+}
+#contact-form button {
+  background-color: var(--accent);
+  border: none;
+  border-radius: 30px;
+  font-weight: 200;
+}
+#contact-form button:hover {
+  background-color: #e05a5a;
+  color: #fff;
+}
+
+/* ===== Contact Details ===== */
+#contact-details {
+  background-color: var(--primary-bg);
+}
+#contact-details h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+#contact-details a {
+  color: var(--accent);
+  text-decoration: none;
+  font-weight: 200;
+}
+#contact-details a:hover {
+  text-decoration: underline;
+}
+
+/* Client Portraits Section Paragraphs */
+#client p {
+  color: #e8e8e8;   /* medium-dark gray for readability */
+}
+
+#studio p{
+  color: #e8e8e8;
+}
+
+/* ===== Story Section ===== */
+#story {
+  background-color: var(--secondary-bg);
+}
+#story h2 {
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: var(--accent);
+}
+#story p {
+  font-size: 1.1rem;
+  line-height: 1.7;
+  font-weight: 200;
+}
+
+/* ===== Profile Image Styling ===== */
+img.rounded-circle {
+  border-radius: 50%;
+  border: 3px solid var(--accent);
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.3);
+  margin-bottom: 30px;
+}
+
+/* ===== Footer ===== */
+footer {
+  background-color: var(--primary-bg);
+  color: var(--muted-text);
+  padding: 20px 0;
+  text-align: center;
+  font-weight: 200;
+}
+footer p {
+  margin: 0;
+}
+
+/* Card base style */
+.card {
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  border-radius: 12px;
+  overflow: hidden;
+}
+
+/* Card hover effect */
+.card:hover {
+  transform: translateY(-12px) scale(1.02); /* lift + slight zoom */
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.2); /* shadow effect */
+}
+
+/* Smooth image zoom effect */
+.card img {
+  transition: transform 0.6s ease;
+}
+/* Text fade-in effect */
+.card-body {
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.card:hover .card-body {
+  opacity: 1;
+  transform: translateY(-5px);
+}
+
+/* Card paragraph text */
+.card-text {
+  font-size: 1rem;              /* clean readable size */
+  line-height: 1.6;             /* good spacing */
+  color: var(--light-text);     /* default dark text */
+}
+
+/* If card is inside a dark section, use light text */
+section:not(.bg-light) .card-text {
+  color: var(--light-text);
+}
+
+.card-text p {
+  color: #000;  /* pure black */
+}
+
+#client .card-text p {
+  color: #000;
+}
+
+#pricing .card-text {
+  color: #fff; /* white */
+}
+
+#booking li{
+  color: #fff;
+}
+
+#booking p{
+  color: #fff;
+}
+
+#potraits p{
+  color:#fff;
+}
+
+.class-text p{
+  color: #000;
+}
+
+#contact-details p a {
+  color: #fff; /* white */
+  text-decoration: none; /* optional: remove underline */
+}
+
+#contact-details p {
+  color: #fff; /* white */
+}
+
+#client .card-text {
+  color: #000; /* solid black */
+}
+#studio .card-text {
+  color: #000; /* solid black */
+}
+#client p {
+  color: #fff; /* white */
+}
+
+/* Placeholder text color */
+#contact-form ::placeholder {
+  color: #aaa;       /* gray placeholders */
+  opacity: 1;        /* ensure full visibility */
+}
+
+/* Input, select, and textarea text color */
+#contact-form input,
+#contact-form select,
+#contact-form textarea {
+  color: #fff;       /* white text when typing */
+  background-color: #222; /* optional: dark background for contrast */
+}

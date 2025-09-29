@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-light bg-light">
+        <div class="container">
+            <a class="navbar-brand" href="#">Lens Aura</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="#studio">Studio Portraits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#lifestyle">Lifestyle Portraits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#client">Client Portraits</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact-form">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#booking">Booking</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+    
+    <!-- Hero Section with Carousel -->
+<section id="hero" class="hero-section">
+  <div id="heroCarousel" class="carousel slide carousel-fade" data-bs-ride="carousel">
+
+    <!-- Indicators -->
+    <div class="carousel-indicators">
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="0" class="active"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="1"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="2"></button>
+      <button type="button" data-bs-target="#heroCarousel" data-bs-slide-to="3"></button>
+    </div>
+
+    <!-- Carousel Inner -->
+    <div class="carousel-inner">
+      <!-- Slide 1 -->
+      <div class="carousel-item active">
+        <img src="images/banner.jpg" class="d-block w-100" alt="Slide 1">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
+          <h1 class="display-4 text-white">Hi! I'm Momina</h1>
+          <p class="lead text-white">A photographer who loves capturing people’s unique personalities through studio and lifestyle portraits.</p>
+          <a href="#about" class="btn btn-light btn-lg mt-3">Learn More</a>
+        </div>
+      </div>
+      <!-- Slide 2 -->
+      <div class="carousel-item">
+        <img src="images/banner2.webp" class="d-block w-100" alt="Slide 2">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
+          <h1 class="display-4 text-white">Lifestyle Portraits</h1>
+          <p class="lead text-white">Capturing personalities through studio and lifestyle portraits.
+            </p>
+          <a href="#studio" class="btn btn-light btn-lg mt-3">View Work</a>
+        </div>
+      </div>
+      <!-- Slide 3 -->
+      <div class="carousel-item">
+        <img src="images/banner3.jpg" class="d-block w-100" alt="Slide 3">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
+          <h1 class="display-4 text-white">Client Portraits</h1>
+          <p class="lead text-white">Families, couples, and professionals.</p>
+          <a href="#lifestyle" class="btn btn-light btn-lg mt-3">View Work</a>
+        </div>
+      </div>
+      <!-- Slide 4 -->
+      <div class="carousel-item">
+        <img src="images/banner4.jpeg" class="d-block w-100" alt="Slide 4">
+        <div class="carousel-overlay"></div>
+        <div class="carousel-caption d-flex flex-column justify-content-center align-items-center">
+          <h1 class="display-4 text-white">Creative Studio</h1>
+          <p class="lead text-white">Lighting & artistry in portraits.</p>
+          <a href="#potraits" class="btn btn-light btn-lg mt-3">View Work</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- Controls -->
+    <button class="carousel-control-prev" type="button" data-bs-target="#heroCarousel" data-bs-slide="prev">
+      <span class="carousel-control-prev-icon"></span>
+    </button>
+    <button class="carousel-control-next" type="button" data-bs-target="#heroCarousel" data-bs-slide="next">
+      <span class="carousel-control-next-icon"></span>
+    </button>
+
+  </div>
+</section>
+
+
+
+    <!-- About Me Section -->
+    <section id="about" class="py-5">
+        <div class="container text-center">
+            <h2>About Me</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <img src="images/minee.png" class="img-fluid rounded-circle" alt="Portrait of me" style="max-width: 400px;">
+                </div>
+                <div class="col-md-6">
+                    <h3>Hi, I'm Momina!</h3>
+                    <p class="lead">
+                        I'm a passionate portrait photographer with a love for capturing genuine emotion and real stories. Photography has been my calling for 2 years, and it continues to fuel my creativity every day.
+                    </p>
+                    <p>
+                        My style focuses on creating images that showcase the personality and unique qualities of my subjects. I believe that everyone has a story to tell, and I strive to capture those moments in a way that feels personal and authentic.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Personal Story Section -->
+    <section id="story" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2>My Story</h2>
+            <p>
+                I started my photography journey 2 years ago when I picked up my first camera and realized that I could freeze moments in time that people would treasure forever. Since then, my love for portraiture has only grown stronger.
+            </p>
+            <p>
+                I find joy in connecting with my subjects and helping them feel comfortable in front of the camera. Whether it’s a professional headshot, family portrait, or candid lifestyle shot, I always aim to highlight what makes each person special.
+            </p>
+            <p>
+                I believe in the power of photographs to tell a story, and I’m always excited to meet new people and capture their stories through my lens.
+            </p>
+        </div>
+    </section>
+
+    
+
+
+    <!-- Studio Portraits Section -->
+    <section id="studio" class="py-5">
+        <div class="container text-center">
+            <h2>Studio Portraits</h2>
+            <p>Professional studio portraits using controlled lighting and creative backdrops.</p>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <!-- Studio Portrait Image 1 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic1.jpg" class="card-img-top" alt="Studio Portrait 1">
+                        <div class="card-body">
+                            <p class="card-text">a dramatic studio portrait of a man in a black suit, using a striking split-lighting technique </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Studio Portrait Image 2 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic2.jpg" class="card-img-top" alt="Studio Portrait 2">
+                        <div class="card-body">
+                            <p class="card-text">a dramatic, low-key studio portrait of a man in a blue-gray sweater utilizing rim lighting </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Studio Portrait Image 3 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic3.jpg" class="card-img-top" alt="Studio Portrait 3">
+                        <div class="card-body">
+                            <p class="card-text"> a moody, stylized studio portrait of a woman wearing a black velvet top using classic low-key lighting.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lifestyle Portraits Section -->
+    <section id="lifestyle" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2>Lifestyle Portraits</h2>
+            <p>Candid moments captured in natural settings, showing real-life personalities.</p>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <!-- Lifestyle Portrait Image 1 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic4.jpg" class="card-img-top" alt="Lifestyle Portrait 1">
+                        <div class="card-body">
+                            <p class="card-text"> a outdoor lifestyle portrait of a young man wearing a black shirt, highlighted by dramatic backlighting. </p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lifestyle Portrait Image 2 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic5.jpg" class="card-img-top" alt="Lifestyle Portrait 2">
+                        <div class="card-body">
+                            <p class="card-text">an elegant lifestyle portrait of a woman , dressed in black, captured in an indoor setting background</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Lifestyle Portrait Image 3 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic6.jpg">
+                        <div class="card-body">
+                            <p class="card-text">a stylish lifestyle portrait of a man  in an open shirt using the dramatic light of shadows and natural light.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Client Portraits Section -->
+    <section id="client" class="py-5">
+        <div class="container text-center">
+            <h2>Client Portraits</h2>
+            <p>Portraits for families, couples, and businesses to capture special moments.</p>
+            <div class="row row-cols-1 row-cols-md-3 g-4">
+                <!-- Client Portrait Image 1 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic7.jpg" class="card-img-top" alt="Client Portrait 1">
+                        <div class="card-body">
+                            <p class="card-text">a women with black business suit in a modern office hallway with glass walls.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Client Portrait Image 2 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic8.jpg" class="card-img-top" alt="Client Portrait 2" 
+     style="width:100%; height:620px; object-fit:cover;">
+
+                        
+                        <div class="card-body">
+                            <p class="card-text">nine professional studio portraits in a black satin shirt, showcasing a variety of poses.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Client Portrait Image 3 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/pic9.jpg" class="card-img-top" alt="Client Portrait 3">
+                        <div class="card-body">
+                            <p class="card-text"> a man wearing a navy blue suit, white shirt,a plain gray studio background.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Types of Portraits Section -->
+    <section id="portraits" class="py-5">
+        <div class="container text-center">
+            <h2>Types of Portraits</h2>
+            <p>Here are some of the types of portrait sessions I offer:</p>
+            <div class="row row-cols-1 row-cols-md-2 g-4">
+                <!-- Portrait Type 1 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/headshot.jpg" class="card-img-top" alt="Headshots">
+                        <div class="card-body">
+                            <h5 class="card-title">Headshots</h5>
+                            <p class="card-text">Professional headshots for your business, LinkedIn, or personal branding. Perfect for actors, corporate professionals, and entrepreneurs.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portrait Type 2 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/fam.jpg" class="card-img-top" alt="Family Portraits">
+                        <div class="card-body">
+                            <h5 class="card-title">Family Portraits</h5>
+                            <p class="card-text">Capture the love and bond of your family in a natural, comfortable setting. Indoor or outdoor sessions are available to suit your style.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portrait Type 3 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/eng.jpg" class="card-img-top" alt="Engagement Shoots">
+                        <div class="card-body">
+                            <h5 class="card-title">Engagement Shoots</h5>
+                            <p class="card-text">Celebrate your love story with an engagement shoot. Let’s create beautiful moments in scenic locations or intimate settings.</p>
+                        </div>
+                    </div>
+                </div>
+                <!-- Portrait Type 4 -->
+                <div class="col">
+                    <div class="card">
+                        <img src="images/products.jpg" class="card-img-top" alt="Creative Studio Work">
+                        <div class="card-body">
+                            <h5 class="card-title">Creative Studio Work</h5>
+                            <p class="card-text">From dramatic lighting to unique backdrops, my studio sessions focus on artistry and creativity to capture something truly special.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Pricing Section -->
+    <section id="pricing" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2>Pricing</h2>
+            <p>I offer personalized photography packages based on your needs. Here’s a rough idea of pricing:</p>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Headshots</h5>
+                            <p class="card-text">56,491 Pkr for a 1-hour session</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Family Portraits</h5>
+                            <p class="card-text">98,859 Pkr for a 2-hour session</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="card">
+                        <div class="card-body">
+                            <h5 class="card-title">Engagement Shoots</h5>
+                            <p class="card-text">127,104 Pkr for a 3-hour session</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="mt-3">Get in touch for a personalized quote tailored to your specific needs.</p>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section id="booking" class="py-5">
+        <div class="container text-center">
+            <h2>How to Book a Shoot</h2>
+            <p>Booking a session is easy! Just follow the steps below:</p>
+            <ol>
+                <li>Choose your session type (Headshots, Family Portraits, etc.)</li>
+                <li>Fill out the contact form below or click on the "Book Now" button to schedule your session.</li>
+                <li>We’ll discuss the details and find the perfect time for your shoot!</li>
+            </ol>
+            <a href="#booking" class="btn btn-primary btn-lg mt-3">Book Now</a>
+        </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section id="contact-form" class="py-5">
+        <div class="container text-center">
+            <h2>Contact Me</h2>
+            <p>If you have any questions or would like to book a shoot, feel free to reach out using the contact form below.</p>
+            <form action="#" method="post" class="row g-3">
+                <div class="col-md-6">
+                    <input type="text" class="form-control" placeholder="Your Name" required>
+                </div>
+                <div class="col-md-6">
+                    <input type="email" class="form-control" placeholder="Your Email" required>
+                </div>
+                <div class="col-md-6">
+                    <select class="form-select" required>
+                        <option value="" disabled selected>Type of Shoot</option>
+                        <option value="headshots">Headshots</option>
+                        <option value="family">Family Portraits</option>
+                        <option value="engagement">Engagement Shoot</option>
+                        <option value="studio">Creative Studio Work</option>
+                    </select>
+                </div>
+                <div class="col-md-6">
+                    <input type="date" class="form-control" placeholder="Preferred Date" required>
+                </div>
+                <div class="col-12">
+                    <textarea class="form-control" placeholder="Message (optional)" rows="4"></textarea>
+                </div>
+                <div class="col-12">
+                    <button type="submit" class="btn btn-primary w-100">Send Message</button>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Social Media Section -->
+    <section id="social" class="py-5 bg-light">
+        <div class="container text-center">
+            <h2>Follow Me</h2>
+            <p>Stay updated with my latest work by following me on social media.</p>
+            <div class="social-icons">
+                <a href="https://www.instagram.com/yourprofile" target="_blank" class="btn btn-outline-dark btn-lg me-3">
+                    <i class="fab fa-instagram"></i> Instagram
+                </a>
+                <a href="https://www.facebook.com/yourprofile" target="_blank" class="btn btn-outline-dark btn-lg me-3">
+                    <i class="fab fa-facebook"></i> Facebook
+                </a>
+                <a href="https://www.twitter.com/yourprofile" target="_blank" class="btn btn-outline-dark btn-lg">
+                    <i class="fab fa-twitter"></i> Twitter
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Phone & Email Section -->
+    <section id="contact-details" class="py-5">
+        <div class="container text-center">
+            <h2>Get in Touch</h2>
+            <p>If you'd prefer to contact me directly, you can reach me via phone or email:</p>
+            <p>
+                <strong>Email:</strong> <a href="mailto:youremail@example.com">youremail@example.com</a><br>
+                <strong>Phone:</strong> <a href="tel:+1234567890">+1 234 567 890</a>
+            </p>
+        </div>
+    </section>
+
+
+
+
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-3">
+        <p>&copy; 2025 My Portfolio</p>
+    </footer>
+
+    <!-- Bootstrap JS & jQuery -->
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
